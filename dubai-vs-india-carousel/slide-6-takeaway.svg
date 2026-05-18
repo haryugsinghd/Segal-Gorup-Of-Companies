@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#ffffff"/>
+
+  <line x1="100" y1="100" x2="200" y2="100" stroke="#ccae67" stroke-width="2"/>
+  <text x="100" y="160" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#ccae67" letter-spacing="4" font-weight="600">THE BOTTOM LINE</text>
+
+  <!-- Decorative quote mark -->
+  <text x="540" y="430" font-family="Playfair Display, Georgia, serif" font-size="200" fill="#ccae67" font-weight="700" text-anchor="middle" opacity="0.85">&#8220;</text>
+
+  <!-- Quote stack -->
+  <text x="540" y="600" font-family="Playfair Display, Georgia, serif" font-size="60" fill="#000000" font-weight="700" text-anchor="middle">Higher returns.</text>
+  <text x="540" y="680" font-family="Playfair Display, Georgia, serif" font-size="60" fill="#ccae67" font-weight="700" text-anchor="middle">Zero tax.</text>
+  <text x="540" y="760" font-family="Playfair Display, Georgia, serif" font-size="60" fill="#000000" font-weight="700" text-anchor="middle">Global currency.</text>
+  <text x="540" y="840" font-family="Playfair Display, Georgia, serif" font-size="60" fill="#ccae67" font-weight="700" text-anchor="middle">Premium lifestyle.</text>
+
+  <!-- Divider -->
+  <line x1="440" y1="920" x2="640" y2="920" stroke="#ccae67" stroke-width="1.5"/>
+
+  <!-- Closing line -->
+  <text x="540" y="1010" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#000000" text-anchor="middle">For serious investors, Dubai isn't an alternative</text>
+  <text x="540" y="1050" font-family="Playfair Display, Georgia, serif" font-size="28" fill="#000000" text-anchor="middle" font-style="italic">— it's the upgrade.</text>
+
+  <!-- Footer -->
+  <line x1="100" y1="1200" x2="980" y2="1200" stroke="#ccae67" stroke-width="1" opacity="0.5"/>
+  <text x="100" y="1250" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#000000" letter-spacing="3" font-weight="500">DUBAI  ·  INVESTOR ADVISORY</text>
+  <text x="980" y="1250" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#ccae67" letter-spacing="4" font-weight="600" text-anchor="end">06 / 07</text>
+</svg>

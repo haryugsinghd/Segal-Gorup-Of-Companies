@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#ffffff"/>
+
+  <line x1="100" y1="100" x2="200" y2="100" stroke="#ccae67" stroke-width="2"/>
+  <text x="100" y="160" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#ccae67" letter-spacing="4" font-weight="600">READY TO INVEST?</text>
+
+  <text x="100" y="430" font-family="Playfair Display, Georgia, serif" font-size="86" fill="#ccae67" font-weight="700">Let's build your</text>
+  <text x="100" y="530" font-family="Playfair Display, Georgia, serif" font-size="86" fill="#000000" font-weight="700">Dubai portfolio.</text>
+
+  <line x1="100" y1="600" x2="280" y2="600" stroke="#ccae67" stroke-width="1.5"/>
+
+  <!-- Body -->
+  <text x="100" y="680" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#000000">Get a private consultation and a curated</text>
+  <text x="100" y="722" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#000000">list of investor-grade properties tailored</text>
+  <text x="100" y="764" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#000000">to your goals.</text>
+
+  <!-- CTA -->
+  <rect x="100" y="850" width="420" height="84" fill="#ccae67"/>
+  <text x="310" y="901" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" letter-spacing="3" font-weight="600" text-anchor="middle">DM TO BOOK A CALL</text>
+
+  <text x="100" y="1010" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#000000" letter-spacing="3" opacity="0.6">SAVE  ·  SHARE  ·  FOLLOW FOR MORE</text>
+
+  <!-- Footer -->
+  <line x1="100" y1="1200" x2="980" y2="1200" stroke="#ccae67" stroke-width="1" opacity="0.5"/>
+  <text x="100" y="1250" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#000000" letter-spacing="3" font-weight="500">DUBAI  ·  INVESTOR ADVISORY</text>
+  <text x="980" y="1250" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#ccae67" letter-spacing="4" font-weight="600" text-anchor="end">07 / 07</text>
+</svg>
